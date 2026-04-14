@@ -1,0 +1,58 @@
+#wrapper h1 {
+    color: darkblue;
+}
+
+nav.main-nav > ul {
+    border: 2px dotted saddlebrown;
+}
+
+h2 + table {
+    width: 100%;
+}
+
+a[href*=pdf]::before{
+    content: "PDF";
+    font-size: x-small;
+    padding: 2px 4px;
+    margin: 0 10px;
+    border-radius: 2px;
+    background: #f00;
+    color: #fff;
+}
+
+a[href*=zip]::after{
+    content: "압축파일";
+    font-size: x-small;
+    padding: 2px 4px;
+    margin: 0 10px;
+    border-radius: 2px;
+    background: rgb(255, 153, 0);
+    color: #fff;
+}
+
+p[title*="internal"] {
+    background-color: #fff9c4; 
+}
+
+a:hover {
+    text-decoration: none; 
+    background-color: #f0f0f0;
+}
+
+tr:nth-child(2n) {
+    background-color: #eeeeee; 
+}
+
+tr:first-child {
+    color: blue;
+}
+
+tr.urgent td:first-child::after {
+    content: "[긴급]";
+    font-weight: bold;
+}
+
+h3::first-letter {
+    font-size: 2em;
+    color: orange;
+}

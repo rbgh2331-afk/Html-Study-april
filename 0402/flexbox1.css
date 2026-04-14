@@ -1,0 +1,107 @@
+#container {
+    width: 500px;
+    height: 300px;
+    margin: 0 auto;
+    display: flex;
+    border: 2px solid black;
+}
+#container div {
+    width: 200px;
+    border: 2px solid black;
+    background: #ccc;
+}
+
+h2 {
+    font-size: 20px;
+    font-weight: bold;
+    padding: 20px;
+}
+
+#container-d {
+    width: 500px;
+    height: 300px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid black;
+}
+#container-d div {
+    width: 200px;
+    border: 2px solid black;
+    background: #ccc;
+}
+
+#container-w {
+    width: 500px;
+    height: 300px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    border: 2px solid black;
+}
+#container-w div {
+    width: 200px;
+    border: 2px solid black;
+    background: #ccc;
+}
+
+#container-wr {
+    width: 500px;
+    height: 300px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap-reverse;
+    border: 2px solid black;
+}
+#container-wr div {
+    width: 200px;
+    border: 2px solid black;
+    background: #ccc;
+}
+
+#container-fl {
+    width: 500px;
+    height: 300px;
+    margin: 0 auto;
+    display: flex;
+    border: 2px solid black;
+}
+#container-fl div {
+    width: 200px;
+    border: 2px solid black;
+    background: #ccc;
+}
+#box1 {
+    order: 2;
+}
+#box2 {
+    order: 3;
+}
+#box3 {
+    order: 1;
+}
+
+#container-fle {
+    width: 500px;
+    height: 100px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    border: 2px solid black;
+}
+#container-fle div {
+    width: 100px;
+    border: 2px solid black;
+    background: #ccc;
+}
+#box4 {
+    align-self: flex-start;
+}
+h1 {
+    text-align: center;
+}
+p {
+    font-weight: bold;
+    text-align: center;
+    font-weight: bold;
+}

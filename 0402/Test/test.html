@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>웹 개발 학습 리트윗 예약</title>
+    <link rel="stylesheet" href="test.css">
+</head>
+<body>
+    <nav class="navi">
+        <ul>
+            <li><a href="#" id="bold">Web Retreat</a></li>
+            <li><a href="#">리트릿 소개</a></li>
+            <li><a href="#">학습 일정</a></li>
+            <li><a href="#">객실 예약</a></li>
+        </ul>
+    </nav>
+
+    <header>
+    </header>
+
+    <div id="bd">
+        <section>
+            <article class="box1">
+                <h2>웹 개발 합습 리트릿</h2>
+                <h3>Learning Retreat</h3>
+                <h3>배움과 럭셔리의 완벽한 조화</h3>
+
+                <ul class="check">
+                    <li>HTML5 & CSS 기초 마스터</li>
+                    <li>실습 중심 프로젝트 개발</li>
+                    <li>현대적인 웹 표준 (HTML5)</li>
+                    <li>문법 및 구조 : 기초부터 심화까지</li>
+                </ul>
+                <P>현대적이고 구조화된 웹 페이지 구축 방법을 배우세요.
+                    <strong>구조</strong>(<mark>핵심 개념</mark>) 및 스타일과
+                    같은 기초 요소를 마스터 하세요.
+                </P>
+                <pre class="pr">(pre) 태그를 사용하면
+공백이나
+줄 바꿈이 입력된 그대로 유지됩니다.
+                </pre>
+            </article>
+            <article class="box2">
+                <h2>주간 학습 여정</h2>
+                <h3>Journey</h3>
+                <table>
+                    <caption style="text-align: left;">HTML5 학습 일정</caption>
+                    <tr style="background-color: rgba(235, 228, 214, 0.87);">
+                        <th>주차</th>
+                        <th>주제</th>
+                        <th>실습 내용</th>
+                        <th>진행방식</th>
+                    </tr>
+                    <tr>
+                        <td>week1</td>
+                        <td colspan="2">Foundations - 텍스트 및 목록 구조 마스터</td>
+                        <td>온라인</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="2">week2</td>
+                        <td rowspan="2">Applications</td>
+                        <td>이력서 폼 & 멀티미디어</td>
+                        <td>대면</td>
+                    </tr>
+                    <tr>
+                        <td>비디오/오디오 삽입</td>
+                        <td>대면</td>
+                    </tr>
+                </table>
+                <br>
+                <P style="text-align: center;">2주 과정 수료 시 인증서 수요</P>
+
+            </article>
+            <article class="box3">
+                <h2>오션 스위트 예약</h2>
+                <h6>⊙ 당신의 완벽한 휴식을 위한 프리미엄 객실을 예약하세요.</h6>
+                <form>
+                    <fieldset>
+                        <legend>연락처 정보</legend>
+                        <label>성명 (법적 실명)</label>
+                        <br>
+                        <input type="text" size="47" style="height: 30px;" placeholder="실명을 입력하세요.">
+                        <br>
+                        <div class="dv">
+                        <label>전화번호</label>
+                        <br>
+                        <input type="tel" size="19" placeholder="010-0000-0000">
+                        </div>
+                        <div class="dv">
+                        <label>이메일 주소</label>
+                        <br>
+                        <input type="email" size="19" placeholder="example@mail.com">
+                        </div>
+                    </fieldset>
+                    <fieldset>
+                        <legend>예약 상세</legend>
+                        <div class="dv1">
+                        <p>도착 날짜</p>
+                        <input type="date">
+                        </div>
+                        <div class="dv1">
+                            <p>객실 유형</p>
+                        <select id="class">
+                            <option value="os"selected>오션뷰 스위트</option>
+                            <option value="vc">비치프론트 빌라</option>
+                            <option value="fe">기본 스위트</option>
+                        </select>
+                        </div>
+                        <div class="dv1">
+                            <p>투숙 인원</p>
+                            <input type="number"min="1"max="5"step="1">
+                            </div>
+                    </fieldset>
+                    <fieldset>
+                        <legend>추가 옵션</legend>
+                        <b>식사 서비스 : </b>
+                        <label>
+                            <input type="radio" name="um" value="j" checked>
+                            <b>조식 포함</b>
+                        </label>
+                        <label>
+                            <input type="radio" name="um" value="n">
+                            <b>포함 안함</b>
+                        </label>
+                        <br>
+                        <br>
+                        <label>
+                            <input type="checkbox" value="리조트 픽업 서비스">
+                            리조트 픽업 서비스
+                        </label>
+                        <label>
+                            <input type="checkbox" value="레이트 체크아웃">
+                            레이트 체크아웃
+                        </label>
+                        <br>
+                        <br>
+                        <legend>
+                            <p>특별 요청사항</p>
+                        </legend>
+                        <textarea name="memo" cols="70" rows="5" placeholder="식단 관련 요구나 기타 요청 사항을 적어주세요."></textarea>
+                    </fieldset>
+                    <br>
+                    <input type="button" value="예약 확정" style="width: 250px; height: 60px; background-color: rgb(70, 82, 85); color: white; float: left;">
+                    <input type="button" value="처음부터 다시" style="width: 250px; height: 60px; background-color: rgb(126, 132, 153); color: white; float: right;">
+                </form>
+            </article>
+        </section>
+    </div>
+</body>
+</html>

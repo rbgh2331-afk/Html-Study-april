@@ -1,0 +1,56 @@
+body {
+    margin: auto;
+    font-family: "맑은 고딕", 돋움;}
+  
+#c1 {
+    width: 600px;
+    margin: auto;
+    border: 2px solid rgb(201, 201, 201);}  
+
+.banner {
+    height: 150px;
+    background-image: url('apple.jpg');
+    padding: 30px 20px;}
+.banner h1 {
+    color: white;
+    margin:15px;
+    font-size: 40px;
+    text-shadow: 3px 3px 4px #111;}
+.banner p {
+    color: white;
+    font-size: 20px;
+    text-shadow: 3px 3px 4px #111;
+    font-weight: bold;}
+  
+.title {
+    color: white;
+    background: rgb(214, 120, 120);
+    padding: 8px 15px;
+    font-size: 14px;
+    font-weight: bold;}
+
+.box {
+    font-size: 20px;
+    background: rgb(255, 255, 255);
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px;
+    font-weight: bold;}  
+  
+.blue {
+    color: blue;
+    font-weight: bold;}
+
+.phone {
+    font-size: 22px;
+    margin: 10px;}
+
+.time {
+    font-size: 12px;}
+
+ul {
+    text-indent: -3em;
+    list-style-type: disc;
+    list-style-position: inside;
+    color: rgb(255, 0, 0);
+    font-size: 20px;}

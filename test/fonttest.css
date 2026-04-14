@@ -1,0 +1,33 @@
+body {
+    font-family: 
+    "맑은 고딕", 
+    돋움, 
+    굴림;
+}
+
+.title { font-size: 2rem; }
+.desc { font-size: 16px; }
+.small { font-size: 0.8em; }
+
+.bold-text {font-weight: 700;}
+.italic-text {font-style: italic;}
+
+a { color: rgb(56, 189, 248); text-decoration: none;}
+.del { text-decoration: line-through;}
+
+h1 { text-shadow: 2px 2px 4px rgb(223, 168, 122);}
+
+p { text-align: justify;
+    line-height: 1.8;
+    text-indent: 1em;}
+
+.cut { width: 150px;
+    white-space:  nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;}
+
+ul {list-style-type: circle;}
+nav ul {list-style: none;}
+
+.custom {list-style-image: url('dog.jpg');}
+.in {list-style-position: inside;}

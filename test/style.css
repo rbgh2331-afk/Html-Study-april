@@ -1,0 +1,17 @@
+h1 { color: red; }
+* {margin: 0;}
+p {font-size: 14px;}
+.bg-red {background: red;}
+#header {height: 100px;}
+h1, h2, .title {
+    text-align: center;
+    color: blue;}
+.alert {color: red !important;}
+#main {color: blue;}
+.text {color: black;}
+.box:hover {
+    -webkit-transform:rotate(15deg);
+    -moz-transform:rotate(15deg);
+    transform:rotate(15deg);
+    background-color: aquamarine;
+}
